@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Prakhar Seth - Full Stack Developer portfolio" />
+  <title>Prakhar Seth | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">Prakhar<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Prakhar Seth</h1>
+      <h2 id="typing"></h2>
+      <p class="lead">
+        Computer Science graduate who enjoys building full-stack web apps and Java applications.
+      </p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn ghost">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h3 class="title">About Me</h3>
+      <p class="about-text">
+        I am a B.Tech Computer Science student from Jhansi, Uttar Pradesh, focused on becoming a
+        software developer. I like solving problems, debugging, and turning ideas into working
+        projects, from Core Java console apps to MERN stack web applications. I am open to fresher
+        and graduate roles.
+      </p>
+    </section>
+
+    <section id="skills" class="section alt">
+      <h3 class="title">Skills</h3>
+      <div class="skills-grid">
+        <div class="card">
+          <h4>Frontend</h4>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li></ul>
+        </div>
+        <div class="card">
+          <h4>Backend</h4>
+          <ul class="chips"><li>Node.js</li><li>Express</li><li>REST APIs</li></ul>
+        </div>
+        <div class="card">
+          <h4>Languages</h4>
+          <ul class="chips"><li>Core Java</li><li>Python (basic)</li><li>OOP</li><li>DSA</li></ul>
+        </div>
+        <div class="card">
+          <h4>Databases &amp; Tools</h4>
+          <ul class="chips"><li>MySQL</li><li>MongoDB</li><li>Git</li><li>AWS (basic)</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h3 class="title">Projects</h3>
+      <p class="muted center" id="projectsStatus">Loading projects...</p>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section id="education" class="section alt">
+      <h3 class="title">Education</h3>
+      <div class="timeline">
+        <div class="item">
+          <h4>B.Tech in Computer Science</h4>
+          <p>Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow</p>
+          <p class="muted">2022 - 2026 &middot; CGPA 7.25</p>
+        </div>
+        <div class="item">
+          <h4>Class 12 &amp; Class 10</h4>
+          <p>R.M.S.G Public School</p>
+          <p class="muted">2020 - 2022 &middot; 75% in both</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h3 class="title">Get In Touch</h3>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <p>Have an opportunity or just want to say hi? Send a message.</p>
+          <p><strong>Email:</strong> <a href="mailto:prakharseth982004@gmail.com">prakharseth982004@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/prakhar-seth-om" target="_blank" rel="noopener">linkedin.com/in/prakhar-seth-om</a></p>
+          <p><strong>Location:</strong> Jhansi, Uttar Pradesh, India</p>
+        </div>
+        <form id="contactForm" class="form" novalidate>
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Your email" required />
+          <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="formStatus" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Prakhar Seth. Built with HTML, CSS, JavaScript, Node.js &amp; MongoDB.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
